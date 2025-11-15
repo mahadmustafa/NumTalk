@@ -1,0 +1,13 @@
+to start frontend go to cd frontend
+run npm run dev 
+
+
+to start backend go to cd backend
+run npm run dev 
+
+now on backend folder run these two commands to make these two user :
+for operator :
+# Create the operator user
+Invoke-RestMethod -Uri "http://localhost:3001/api/debug/create-user" -Method Post -Headers @{"Content-Type"="application/json"} -Body '{"username":"operator","password":"operator123"}'
+for admin :
+Invoke-RestMethod -Uri "http://localhost:3001/api/register" -Method Post -Headers @{"Content-Type"="application/json"} -Body '{"username":"admin","password":"admin123"}'
